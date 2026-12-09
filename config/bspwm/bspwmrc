@@ -8,6 +8,12 @@
 # xmodmap
 # xmodmap .Xmodmap
 
+# Teclado: br e us-intl como grupos do XKB; Alt+Space alterna (grp:alt_space_toggle).
+# A troca acontece no próprio X, sem recarregar o keymap, então o sxhkd não
+# perde os atalhos (ele ignora mapping notify por padrão, ver sxhkd(1)).
+# -option "" limpa opções anteriores, já que o setxkbmap as acumula.
+setxkbmap -layout br,us -variant abnt2,intl -option "" -option grp:alt_space_toggle
+
 # Background
 $HOME/.fehbg
 

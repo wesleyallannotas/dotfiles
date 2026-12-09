@@ -1,9 +1,5 @@
 #-----wesleyallan-sxhkd-Config-File-----
 
-# Toggle Keyboard Layout
-alt + space
-    ~/.config/sxhkd/toggle-layout.sh
-
 # Terminal Emulator 
 super + Return
   alacritty
