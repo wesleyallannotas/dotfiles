@@ -1,6 +1,6 @@
 #!/bin/sh
 # Osvaldo Cruz, SP, BR (OpenWeather city ID; the name alone is ambiguous)
-# Módulo com tail = true: um clique (kill -USR1 %pid%) alterna entre só a
+# Módulo com tail = true: um clique (USR1 via pgrep --parent %pid%) alterna entre só a
 # temperatura e temperatura + cidade, estado e país, como o módulo de data.
 # Padrão do wiki do polybar: https://github.com/polybar/polybar/wiki/Module:-script
 
